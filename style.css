@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #0b0b12;
+    color: #eaeaf0;
+}
+
+/* TOPO */
+
+.topbar {
+    position: absolute;
+    width: 100%;
+    padding: 20px 50px;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    align-items: center;
+    gap: 10px;
+}
+
+body {
+    -webkit-user-select: none; /* Chrome, Safari */
+    -moz-user-select: none;    /* Firefox */
+    -ms-user-select: none;     /* IE/Edge antigo */
+    user-select: none;         /* Padrão */
+}
+
+.logo-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-image: url("img/nyxbot.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.logo span {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/*   HERO   */
+
+.hero {
+    min-height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(180deg, rgba(10,10,20,.85), rgba(10,10,20,.95)),
+        url("background.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    text-align: center;
+    max-width: 750px;
+    padding: 40px;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    opacity: 0.85;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/*   BOTÃO   */
+
+.invite-btn {
+    display: inline-block;
+    padding: 16px 40px;
+    background: #7c7cff;
+    color: #000;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.invite-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.95;
+}
+
+/*   INFO   */
+
+.info {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.info-box {
+    background: #141425;
+    padding: 30px;
+    border-radius: 20px;
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        opacity 0.35s ease;
+    opacity: 0.85;
+}
+
+.info-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(124, 124, 255, 0.25);
+    opacity: 1;
+}
+
+.info-box h2 {
+    margin-bottom: 15px;
+    color: #7c7cff;
+}
+
+.info-box p {
+    opacity: 0.85;
+    line-height: 1.6;
+}
+
+/*   RODAPÉ   */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #0b0b12;
+    color: #777;
+}
+
+/* CURSOR*/
+
+* {
+    cursor: url("img/cursor.png") 8 8, auto;
+}
+
+/*   CLICK EXPLOSION   */
+
+.click-particle {
+    position: fixed;
+    pointer-events: none;
+    font-size: 22px;
+    animation: explode 700ms ease-out forwards;
+    user-select: none;
+}
+
+@keyframes explode {
+    0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(var(--x), var(--y)) scale(0.2);
+        opacity: 0;
+    }
+}
+
+/* SCROLLBAR*/
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0b0b12; /* fundo do site */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #7c7cff; /* cor do Nyx */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #9a9aff;
+}
+
+html {
+    scrollbar-width: thin;
+    scrollbar-color: #7c7cff #0b0b12;
+}
